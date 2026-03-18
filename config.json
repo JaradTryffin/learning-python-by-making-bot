@@ -1,0 +1,11 @@
+{
+  "symbol": "BTC/USDT",
+  "timeframe": "1h",
+  "fast_ma": 20,
+  "slow_ma": 50,
+  "initial_capital": 10000.0,
+  "risk_pct": 0.02,
+  "candle_limit": 500,
+  "use_testnet": true,
+  "poll_interval_seconds": 60
+}
